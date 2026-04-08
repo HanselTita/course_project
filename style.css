@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    background-color: #f7efe9;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    margin: 0 auto;
+}
+
+.navigation {
+    width: 100%;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.navigation ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: inline-flex;
+    gap: 20px;
+}
+
+.navigation a {
+    text-decoration: none;
+}
+
+.promotion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 40px;
+    text-align: center;
+}
+
+.promotion h1 {
+    animation: none;
+}
+
+.promotion h1:hover {
+    animation: rotate-once 2s ease forwards;
+}
+
+@keyframes rotate-once {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+.blog {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.blog article {
+    flex: 1 1 250px;
+    max-width: 300px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.blog article:hover {
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.15);
+    border-color: rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    margin: 0 0 20px 0;
+    font-size: 3rem;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    text-align: center;
+}
+
+footer div {
+    flex: 1 1 250px;
+    max-width: 300px;
+    padding: 10px;
+}
